@@ -1,4 +1,4 @@
-public abstract class Vehicle {
+public abstract class Vehicle implements Serviceable {
 
    private String brand;
    private String model;
@@ -27,5 +27,6 @@ public abstract class Vehicle {
    public abstract void moveBackward();
    public abstract void moveLeft();
    public abstract void moveRight();
+   public void service() {}
 
 }

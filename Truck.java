@@ -1,4 +1,4 @@
-class Truck extends Vehicle {
+class Truck extends Vehicle implements Serviceable {
 
    private int numberOfWheels;
    
@@ -9,28 +9,33 @@ class Truck extends Vehicle {
    
    @Override 
    public void displayInfo() {
-   super.displayInfo();
-   System.out.println("Number of Wheels: " + numberOfWheels);
+      super.displayInfo();
+      System.out.println("Number of Wheels: " + numberOfWheels);
    }
    
    @Override
    public void moveForward() {
-   System.out.println("A truck moves forward");
+      System.out.println("A truck moves forward");
    }
     
    @Override
    public void moveBackward() {
-   System.out.println("A truck moves backward");
+      System.out.println("A truck moves backward");
    }
    
    @Override
    public void moveLeft() {
-   System.out.println("A truck moves left");
+      System.out.println("A truck moves left");
    }
 
    @Override
    public void moveRight() {
-   System.out.println("A truck moves right");
+      System.out.println("A truck moves right");
    }
+   
+   public void service() {
+      System.out.println("Inspect cargo brakes.");
+   }
+
 
 }

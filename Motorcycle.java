@@ -1,4 +1,4 @@
-class Motorcycle extends Vehicle {
+class Motorcycle extends Vehicle implements Serviceable {
 
    private String engineType;
    
@@ -9,28 +9,33 @@ class Motorcycle extends Vehicle {
    
    @Override 
    public void displayInfo() {
-   super.displayInfo();
-   System.out.println("Engine Type: " + engineType);
+      super.displayInfo();
+      System.out.println("Engine Type: " + engineType);
    }
    
    @Override
    public void moveForward() {
-   System.out.println("A motorcycle moves forward");
+      System.out.println("A motorcycle moves forward");
    }
     
    @Override
    public void moveBackward() {
-   System.out.println("A motorcycle moves backward");
+      System.out.println("A motorcycle moves backward");
    }
    
    @Override
    public void moveLeft() {
-   System.out.println("A motorcycle moves left");
+      System.out.println("A motorcycle moves left");
    }
 
    @Override
    public void moveRight() {
-   System.out.println("A motorcycle moves right");
+      System.out.println("A motorcycle moves right");
    }
+   
+   public void service() {
+      System.out.println("Inspect tires and brakes.");
+   }
+
 
 }

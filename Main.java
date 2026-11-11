@@ -10,6 +10,10 @@ public class Main {
      vehicle.moveLeft();
      vehicle.moveRight();
    }
+   
+   public static void performService(Serviceable item) {
+      item.service();
+   }
 
    public static void main(String[] args) { 
       Vehicle vehicle = new Car ("Honda", "Civic", 2019, 4);
@@ -28,7 +32,7 @@ public class Main {
          Car car = new Car("Honda", "City", 2023, 4);
          Motorcycle motor = new Motorcycle("Yamaha", "Aerox", 2023, "Automatic");
          Truck truck = new Truck("Kenworth", "T680", 2026, 18); 
-      
+               
       printDetails(car);
       System.out.println();
       printDetails(motor);
@@ -43,10 +47,21 @@ public class Main {
          new Truck("Scania", "R660", 2026, 12) 
       };
       
-         for(Vehicle currentVehicle : vehicles){
+         for(Vehicle currentVehicle : vehicles) {
             printDetails(currentVehicle);
             printAbstractDetails(currentVehicle);
             System.out.println();
          }
-      }
+         
+      Printer printer = new Printer();
+
+         
+      Serviceable[] serviceables = {
+      car, motor, truck, printer
+      };
+      
+      for(Serviceable currentServiceable : serviceables) {
+         performService(currentServiceable);
+      }   
+    }
 }
