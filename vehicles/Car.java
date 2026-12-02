@@ -1,4 +1,8 @@
-class Car extends Vehicle implements Serviceable {
+package vehicles;
+
+import contracts.Serviceable;
+
+public class Car extends Vehicle implements Serviceable {
 
    private int numberOfDoors;
    

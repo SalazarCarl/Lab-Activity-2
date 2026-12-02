@@ -1,3 +1,12 @@
+package app;
+
+import contracts.Serviceable;
+import devices.Printer;
+import vehicles.Vehicle;
+import vehicles.Car;
+import vehicles.Motorcycle;
+import vehicles.Truck;
+
 public class Main {
 
    public static void printDetails (Vehicle vehicle){

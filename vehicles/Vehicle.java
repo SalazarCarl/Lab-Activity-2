@@ -1,4 +1,6 @@
-public abstract class Vehicle implements Serviceable {
+package vehicles;
+
+public abstract class Vehicle {
 
    private String brand;
    private String model;
@@ -10,7 +12,7 @@ public abstract class Vehicle implements Serviceable {
    this.year = year;
    }
         
-   void displayInfo() {
+   public void displayInfo() {
       System.out.println("Brand: " + brand + ", "+ "Model: " + model + ", " + "Year: " + year);
    }   
 
@@ -27,6 +29,4 @@ public abstract class Vehicle implements Serviceable {
    public abstract void moveBackward();
    public abstract void moveLeft();
    public abstract void moveRight();
-   public void service() {}
-
 }
